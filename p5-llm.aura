@@ -1,6 +1,6 @@
 ;; P5: an LLM proposes rule STRUCTURES, offline only.
 ;;
-;; MiniMax-M3.1-Flash through std/llm llm:chat (reasoning_effort minimal,
+;; MiniMax-M4 through std/llm llm:chat (reasoning_effort minimal,
 ;; --grant net). Each proposal is Aura code for rule-entry. It goes
 ;; through exactly the gates an ES candidate goes through
 ;; (gate-candidate!: prop:check-proposal limited to rule-* defines with

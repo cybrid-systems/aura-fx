@@ -65,7 +65,7 @@ python3 bridge/fc_adapter.py live --offline --session out/live-session.json
 if [ -n "${MINIMAX_API_KEY:-}" ]; then
   LLM_API_KEY="$MINIMAX_API_KEY" \
   LLM_BASE_URL="${LLM_BASE_URL:-https://api.minimaxi.com/v1}" \
-  LLM_MODEL="${LLM_MODEL:-MiniMax-M3.1-Flash}" \
+  LLM_MODEL="${LLM_MODEL:-MiniMax-M4}" \
     meter p5 aura run p5-llm.aura --grant net --quiet
   ok p5 P5_OK
 else
